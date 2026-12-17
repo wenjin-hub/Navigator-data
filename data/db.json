@@ -857,6 +857,14 @@
           "desc": "",
           "icon": "",
           "tags": []
+        },
+        {
+          "id": 120,
+          "name": "ApacheCN - 开源技术中文文档与 GitHub 项目精选",
+          "url": "https://apachecn.org/",
+          "desc": "",
+          "icon": "",
+          "tags": []
         }
       ],
       "ownVisible": true
@@ -884,14 +892,6 @@
           "title": "移动设备书签",
           "icon": "",
           "nav": [
-            {
-              "id": 120,
-              "name": "ApacheCN - 开源技术中文文档与 GitHub 项目精选",
-              "url": "https://apachecn.org/",
-              "desc": "",
-              "icon": "",
-              "tags": []
-            },
             {
               "id": 121,
               "name": "GitHub中文社区",
