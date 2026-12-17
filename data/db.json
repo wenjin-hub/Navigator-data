@@ -798,14 +798,6 @@
               "index": "",
               "ownVisible": false,
               "topTypes": []
-            },
-            {
-              "id": 122,
-              "name": "微信表情",
-              "url": "https://sticker.weixin.qq.com/cgi-bin/mmemoticonwebnode-bin/pages/home",
-              "desc": "艺术家可以在这里提交你的表情作品，富有创意、精心为微信制作的表情将有机会出现在微信客户端，获得亿万用户的关注。",
-              "icon": "",
-              "tags": []
             }
           ]
         },
