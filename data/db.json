@@ -881,14 +881,7 @@
       "id": 112,
       "title": "浏览器新增",
       "icon": "",
-      "nav": [
-        {
-          "id": 119,
-          "title": "移动设备书签",
-          "icon": "",
-          "nav": []
-        }
-      ]
+      "nav": []
     }
   ],
   "searchEngines": [
