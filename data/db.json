@@ -876,12 +876,6 @@
         }
       ],
       "ownVisible": true
-    },
-    {
-      "id": 112,
-      "title": "浏览器新增",
-      "icon": "",
-      "nav": []
     }
   ],
   "searchEngines": [
