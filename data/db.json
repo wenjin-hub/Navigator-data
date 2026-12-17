@@ -841,6 +841,14 @@
           "desc": "专注精品实用的导航网站",
           "icon": "https://wenjin-navigator.pages.dev/assets/logo.089db2358f.png",
           "iconFit": "contain"
+        },
+        {
+          "id": 117,
+          "name": "(6) LINUX DO - 新的理想型社区",
+          "url": "https://linux.do/",
+          "desc": "",
+          "icon": "",
+          "tags": []
         }
       ],
       "ownVisible": true
@@ -860,14 +868,6 @@
               "title": "浏览器新增2026.11",
               "icon": "",
               "nav": [
-                {
-                  "id": 117,
-                  "name": "(6) LINUX DO - 新的理想型社区",
-                  "url": "https://linux.do/",
-                  "desc": "",
-                  "icon": "",
-                  "tags": []
-                },
                 {
                   "id": 118,
                   "name": "邮箱购买渠道 | Link3",
