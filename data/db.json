@@ -498,6 +498,14 @@
               "desc": "各种文件格式转换",
               "rate": 5,
               "id": 44
+            },
+            {
+              "id": 115,
+              "name": "精选 DSH 插件 — DeepSeek Harness (dsh) 插件列表",
+              "url": "https://awesome-dsh-plugin.com/?q=dsh-wallpaper-engine",
+              "desc": "",
+              "icon": "",
+              "tags": []
             }
           ]
         },
@@ -836,6 +844,66 @@
         }
       ],
       "ownVisible": true
+    },
+    {
+      "id": 112,
+      "title": "浏览器新增",
+      "icon": "",
+      "nav": [
+        {
+          "id": 113,
+          "title": "书签栏",
+          "icon": "",
+          "nav": [
+            {
+              "id": 116,
+              "title": "浏览器新增2026.11",
+              "icon": "",
+              "nav": [
+                {
+                  "id": 117,
+                  "name": "(6) LINUX DO - 新的理想型社区",
+                  "url": "https://linux.do/",
+                  "desc": "",
+                  "icon": "",
+                  "tags": []
+                },
+                {
+                  "id": 118,
+                  "name": "邮箱购买渠道 | Link3",
+                  "url": "https://link3.cc/15303812285",
+                  "desc": "",
+                  "icon": "",
+                  "tags": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 119,
+          "title": "移动设备书签",
+          "icon": "",
+          "nav": [
+            {
+              "id": 120,
+              "name": "ApacheCN - 开源技术中文文档与 GitHub 项目精选",
+              "url": "https://apachecn.org/",
+              "desc": "",
+              "icon": "",
+              "tags": []
+            },
+            {
+              "id": 121,
+              "name": "GitHub中文社区",
+              "url": "https://gitcn.org/",
+              "desc": "",
+              "icon": "",
+              "tags": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "searchEngines": [
@@ -883,7 +951,6 @@
       "board",
       "mobile"
     ],
-    "accessPwdHash": "4c0279940cc283c3e09a5b5761b6b73cf9dfc19343780f481ceb68c7f4057f64",
     "layoutOptions": {
       "clear": {
         "background": "",
@@ -937,6 +1004,7 @@
       }
     },
     "searchVisibilityRevision": 1,
+    "accessPwdHash": "4c0279940cc283c3e09a5b5761b6b73cf9dfc19343780f481ceb68c7f4057f64",
     "adminPwdHash": "b9333d57dbd733f0cd7efbf5edbb24e320abba5d1abd63be8ff5d7dce1c12ce4"
   },
   "groupedSearchEngines": [
