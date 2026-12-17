@@ -865,6 +865,14 @@
           "desc": "",
           "icon": "",
           "tags": []
+        },
+        {
+          "id": 121,
+          "name": "GitHub中文社区",
+          "url": "https://gitcn.org/",
+          "desc": "",
+          "icon": "",
+          "tags": []
         }
       ],
       "ownVisible": true
@@ -891,16 +899,7 @@
           "id": 119,
           "title": "移动设备书签",
           "icon": "",
-          "nav": [
-            {
-              "id": 121,
-              "name": "GitHub中文社区",
-              "url": "https://gitcn.org/",
-              "desc": "",
-              "icon": "",
-              "tags": []
-            }
-          ]
+          "nav": []
         }
       ]
     }
