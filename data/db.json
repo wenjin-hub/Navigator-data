@@ -849,6 +849,14 @@
           "desc": "",
           "icon": "",
           "tags": []
+        },
+        {
+          "id": 118,
+          "name": "邮箱购买渠道 | Link3",
+          "url": "https://link3.cc/15303812285",
+          "desc": "",
+          "icon": "",
+          "tags": []
         }
       ],
       "ownVisible": true
@@ -867,16 +875,7 @@
               "id": 116,
               "title": "浏览器新增2026.11",
               "icon": "",
-              "nav": [
-                {
-                  "id": 118,
-                  "name": "邮箱购买渠道 | Link3",
-                  "url": "https://link3.cc/15303812285",
-                  "desc": "",
-                  "icon": "",
-                  "tags": []
-                }
-              ]
+              "nav": []
             }
           ]
         },
